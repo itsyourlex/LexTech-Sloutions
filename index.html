@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lex's Profile</title>
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>Lex's Profile</h1>
+    <nav>
+      <a href="#bio">Bio</a>  
+      <a href="#hobbies">Hobbies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BIO SECTION -->
+    <article id="bio">
+      <h2>Bio</h2>
+      <picture>
+        <source srcset="Lex_suit.jpg" media="(min-width: 800px)">
+        <source srcset="Lex_suit.jpg" media="(min-width: 500px)">
+        <img src="Lex_suit.jpg" alt="Profile Picture of Lex" class="profile-img">
+      </picture>
+
+      <p data-role="Student" data-interest="Web Development">
+        Hi! I'm Lex, a web developer specializing in HTML5, CSS, and building responsive, accessible web applications.
+      </p>
+
+      <aside>
+        <p><strong>Fun Fact:</strong> I love HTML, CSS, AND JAVASCRIPT!</p>
+        <p><strong>Role:</strong> Student</p>
+        <p><strong>Date of Birth:</strong> <time datetime="2005-09-19">September 19, 2005</time></p>
+      </aside>
+
+      <details>
+        <summary><strong>Achievements & Certifications</strong></summary>
+        <ul>
+          <li>HTML5 Certified</li>
+          <li>Top 1 in Web Development</li>
+        </ul>
+      </details>
+    </article>
+
+    <!-- HOBBIES SECTION -->
+    <section id="hobbies">
+      <h2>Hobbies</h2>
+      <ul>
+        <li>Coding mini-projects</li>
+        <li>Reading tech blogs</li>
+        <li>Playing chess</li>
+        <li>Playing guitar</li>
+        <li>Playing games</li>
+      </ul>
+
+      <iframe width="100%" height="200" src="https://www.youtube.com/embed/dD2EISBDjWM" 
+              title="Learn HTML Basics" frameborder="0" 
+              allowfullscreen></iframe>
+    </section>
+  </main>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact Info</h2>
+    <form>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="lex@example.com" required>
+
+      <label for="mobile">Mobile:</label>
+      <input type="tel" id="mobile" name="mobile" placeholder="09663213582" pattern="[0-9]{11}" required>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label for="favcolor">Favorite Color:</label>
+      <input type="color" id="favcolor" name="favcolor">
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Connect with me:</p>
+    <a href="https://web.facebook.com/IgItsyourlex.00" target="_blank">Facebook</a> |
+    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+  </footer>
+
+  <!-- Link external JS -->
+  <script src="script.js"></script>
+</body>
+</html>
